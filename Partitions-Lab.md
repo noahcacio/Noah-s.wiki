@@ -1,0 +1,1 @@
+In this lab we focused on learning how to use and understand the tools you would use to fix and examine drive volumes and file systems. I found this lab very interesting similar to last drive because this is a gray area for me when it comes to understanding how to view and especially fix files and other internals in a computer.
