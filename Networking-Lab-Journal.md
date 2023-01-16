@@ -1,3 +1,0 @@
-
-
-In today's lab we learned different prompts to put into the computer to receive IP addresses as well as other interesting information about our computers. We did this cool thing where we traced all the towers our computer hit when trying to get to certain points like UVM and then some place outside of the US I believe. I really enjoyed this lab because I enjoy learning more things I can do with the common center on the computer just in case I may ever need to use it at some point in my life. Overall I really enjoyed this lab because it wasn’t too difficult, I enjoyed learning this new information and it was also very useful so overall it was very good.
