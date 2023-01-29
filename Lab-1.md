@@ -1,0 +1,1 @@
+In this lab, we learned how to more properly use command center to achieve certain things such as IP's, certain addresses, and last but not least certain inputs that will help us get different information.
