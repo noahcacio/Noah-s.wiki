@@ -1,1 +1,0 @@
-In this lab we learned how to ping devices while using packet tracer and how to see the proper source and destination MACs when doing this. This was a good lab because it gave me better insight on how to go about using packet tracer which is something I know I will be using more of in the future.
