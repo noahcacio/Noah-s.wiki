@@ -1,1 +1,0 @@
-In this lab we learned how to test remote traffic as well as different ways to capture ping requests. This lab was not too complex, all you needed was your workstation and a partner really. Labs like this are very interesting and informative for me though because I find stuff like the Pinging another persons computer and comparing the MAC addresses to be extremely interesting.
