@@ -1,0 +1,1 @@
+Currently, I am scrambling to figure things out at home and in school. My plan as of right now is not complete but I know I will be going back through all of your videos as well as all my past labs and creating a step-by-step process to ensure I am as prepared for this as I am. This journal will be updated the more I get this plan together.
